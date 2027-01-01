@@ -11,7 +11,7 @@
   --ivory: #f4ead6;
   --muted: #bfb3a0;
   --error: #ff9b8a;
-  --font-heading: 'Fraunces Variable', Georgia, 'Times New Roman', serif;
+  --font-heading: 'DM Sans Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-body: 'DM Sans Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --header-h: 76px;
   --radius: 14px;
@@ -216,7 +216,7 @@ a:hover .arrow {
   border-radius: 6px;
   background: linear-gradient(160deg, rgba(212, 169, 82, 0.16), rgba(212, 169, 82, 0.02));
   font-family: var(--font-heading);
-  font-style: italic;
+  font-style: normal;
   font-weight: 600;
   font-size: 1.05rem;
   letter-spacing: 0.06em;
@@ -466,14 +466,14 @@ a:hover .arrow {
   max-width: 9ch;
   margin-top: 1.25rem;
   font-size: clamp(3.2rem, 8vw, 6.6rem);
-  font-weight: 400;
+  font-weight: 600;
   line-height: 0.98;
-  letter-spacing: -0.03em;
+  letter-spacing: -0.035em;
 }
 
 .hero h1 em {
   display: block;
-  font-style: italic;
+  font-style: normal;
   color: var(--gold-light);
 }
 
@@ -611,7 +611,7 @@ a:hover .arrow {
 
 .service-number {
   font-family: var(--font-heading);
-  font-style: italic;
+  font-style: normal;
   font-size: 1.6rem;
   color: var(--gold);
 }
@@ -813,7 +813,7 @@ a:hover .arrow {
 
 .portrait-ring span {
   font-family: var(--font-heading);
-  font-style: italic;
+  font-style: normal;
   font-size: clamp(3rem, 6vw, 4.4rem);
   letter-spacing: 0.04em;
   color: var(--gold-light);
