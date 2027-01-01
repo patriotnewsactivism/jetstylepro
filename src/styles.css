@@ -440,7 +440,7 @@ a:hover .arrow {
   width: 78%;
   height: 100%;
   object-fit: cover;
-  object-position: 38% 30%;
+  object-position: 32% 18%;
   mask-image: linear-gradient(90deg, transparent, #000 45%);
 }
 
@@ -709,7 +709,7 @@ a:hover .arrow {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 45% 18%;
+  object-position: 38% 16%;
 }
 
 .ministry-media::after {
@@ -781,7 +781,7 @@ a:hover .arrow {
 
 .portrait > img {
   object-fit: cover;
-  object-position: 50% 18%;
+  object-position: 50% 15%;
 }
 
 .portrait-placeholder {
@@ -908,6 +908,7 @@ a:hover .arrow {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: 45% 24%;
   background: #0b0908;
 }
 
@@ -1010,6 +1011,7 @@ a:hover .arrow {
   height: auto;
   aspect-ratio: 16 / 10;
   object-fit: cover;
+  object-position: 28% 20%;
   border: 1px solid var(--line);
   border-radius: var(--radius);
 }
@@ -1595,13 +1597,13 @@ a:hover .arrow {
     inset: 0;
     width: 100%;
     height: 68%;
-    object-position: 32% 18%;
-    opacity: 0.95;
-    mask-image: linear-gradient(to bottom, #000 58%, transparent);
+    object-position: 30% 14%;
+    opacity: 0.96;
+    mask-image: linear-gradient(to bottom, #000 60%, transparent);
   }
 
   .hero::after {
-    background: linear-gradient(to top, var(--bg) 12%, rgba(7, 6, 5, 0.72) 44%, rgba(7, 6, 5, 0.08) 88%);
+    background: linear-gradient(to top, var(--bg) 12%, rgba(7, 6, 5, 0.7) 42%, rgba(7, 6, 5, 0.06) 86%);
   }
 
   .hero-content {
@@ -1734,7 +1736,12 @@ a:hover .arrow {
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
-  object-position: 50% 22%;
+  object-position: 42% 18%;
+  transition: transform 0.35s ease;
+}
+
+.gallery-item:hover .gallery-img {
+  transform: scale(1.04);
 }
 
 .gallery-caption {
@@ -1744,4 +1751,24 @@ a:hover .arrow {
   font-weight: 500;
   color: var(--muted);
   border-top: 1px solid var(--line);
+}
+
+/* Responsive focal-point tuning */
+@media (max-width: 720px) {
+  .ministry-media img {
+    object-position: 38% 12%;
+  }
+  .portrait > img {
+    object-position: 50% 12%;
+  }
+  .dates-image {
+    object-position: 26% 18%;
+  }
+  .media-frame video {
+    object-position: 42% 20%;
+  }
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+  }
 }
