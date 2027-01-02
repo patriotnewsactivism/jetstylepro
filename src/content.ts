@@ -276,7 +276,7 @@ export const header = {
 
 export const hero = {
   id: "home" as const,
-  eyebrow: "Pianist / Keyboardist",
+  eyebrow: "Piano / Organ / Keyboard",
   heading: "Jason Erik Thompson",
   tagline: "Soulful keys for worship, live performance, and the studio.",
   intro:
